@@ -5,6 +5,7 @@
 # 2. 구성
 ## 2.1 시스템 구성도
 
+12
 
 |  <center>Header1</center> |  <center>Header2</center> |  <center>Header3</center> |
 
