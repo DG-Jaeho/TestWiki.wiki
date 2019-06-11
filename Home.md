@@ -6,8 +6,12 @@
 ## 2.1 시스템 구성도
 
 12
-
-| <center>Header1</center> | <center>Header2</center> | <center>Header3</center> |
+90
+|                |ASCII                          |HTML                         |
+|----------------|-------------------------------|-----------------------------|
+|Single backticks|`'Isn't this fun?'`            |'Isn't this fun?'            |
+|Quotes          |`"Isn't this fun?"`            |"Isn't this fun?"            |
+|Dashes          |`-- is en-dash, --- is em-dash`|-- is en-dash, --- is em-dash|
 
 
 | 모델| Albabot-ad1  |
