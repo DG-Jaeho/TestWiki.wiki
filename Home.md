@@ -7,14 +7,11 @@
 1243
 3341
 
-|                |ASCII                          |
-|Single backticks|`'Isn't this fun?'`            |
-|Quotes          |`"Isn't this fun?"`            |
-|Dashes          |`-- is en-dash, --- is em-dash`|
 
 ---
 
 | 모델                   | Albabot-ad1    |
+|------------------------|----------------|
 | 최대 이동속도           | 0.5 ms         |
 | 최대 회전속도           | 1.6 rad/s      | 
 | 최대 가반하중           |                |
