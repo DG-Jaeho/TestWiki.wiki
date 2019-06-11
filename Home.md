@@ -7,7 +7,7 @@
 
 12
 
-|  <center>Header1</center> |  <center>Header2</center> |  <center>Header3</center> |
+| <center>Header1</center> | <center>Header2</center> | <center>Header3</center> |
 
 
 | 모델| Albabot-ad1  |
