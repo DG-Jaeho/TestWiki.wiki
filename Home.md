@@ -1,7 +1,8 @@
+---
 # 1. 제품의 특징
 
 ![image](https://drive.google.com/uc?export=view&id=1Ef7_Ty9x6Pzbi2y0qChQXlh69Z8gDcGU)
-
+---
 # 2. 구성
 ## 2.1 시스템 구성도
 1243
@@ -9,9 +10,8 @@
 
 
 ---
-
-| 모델                   | Albabot-ad1    |
 |------------------------|----------------|
+| 모델                   | Albabot-ad1    |
 | 최대 이동속도           | 0.5 ms         |
 | 최대 회전속도           | 1.6 rad/s      | 
 | 최대 가반하중           |                |
